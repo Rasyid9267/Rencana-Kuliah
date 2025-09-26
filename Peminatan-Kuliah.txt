@@ -1,0 +1,18 @@
+ROADMAP PEMBELAJARAN PEMINATAN
+ARTIFICIAL INTELEGENT
+
+Semester	Kode	Mata Kuliah
+3	KP305	 Kecerdasan Buatan
+4	KP410	Pemrosesan Bahasa Alami
+5	KP412	Deep Learning
+5	KP420	Strategi Pencarian dan Game
+5	KP422	Botani Informatika
+6	KP421	Kecerdasan Tiruan Lanjut
+6	KP411	Jaringan Syaraf Tiruan
+6	KP418	Analisis Sentimen
+
+📌 Tips Pengembangan Diri di Peminatan AI:
+•	Pelajari Python, NumPy, Pandas, TensorFlow, Keras, PyTorch sejak awal.
+•	Ikuti kursus online tambahan (Coursera, edX, DeepLearning.ai).
+•	Ikut serta dalam proyek riset, kompetisi AI (seperti Kaggle), dan magang di bidang terkait.
+•	Ambil MBKM atau kelas merdeka yang relevan seperti riset AI, proyek data, atau AI untuk bisnis.
